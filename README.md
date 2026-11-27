@@ -13,11 +13,9 @@
 
 - 🧠 I want to learn [Elixir](https://elixir-lang.org/)
 
-- 📝 I may write articles on [https://yopro.studio/](https://yopro.studio/)
-
 - 💬 Ask me about **anything**
 
-- 📫 How to reach me **yopro@yopro20.com**
+- 📫 How to reach me **adam@admr.dev**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
