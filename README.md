@@ -7,9 +7,7 @@
 
 - 🔭 I’m currently working on [Twitter to Bluesky Mirror](https://github.com/Yoproo20/twitter-to-bluesky-template)
 
-- 🌱 I’m currently learning **AI, Java, Python**
-
-- 👯 I’m looking to collaborate on [XMCL](https://github.com/Voxelum/x-minecraft-launcher)
+- 🌱 I’m currently learning **AI-focused development, Java, Python**
 
 - 🧠 I want to learn [Elixir](https://elixir-lang.org/)
 
